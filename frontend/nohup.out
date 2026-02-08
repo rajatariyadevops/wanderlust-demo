@@ -1,0 +1,31 @@
+
+> frontend@0.0.0 dev
+> vite --host
+
+
+  VITE v4.5.14  ready in 431 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.88.129:5173/
+  ➜  Network: http://172.18.0.1:5173/
+
+> frontend@0.0.0 dev
+> vite --host
+
+
+  VITE v4.5.14  ready in 247 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.88.129:5173/
+  ➜  Network: http://172.18.0.1:5173/
+
+> frontend@0.0.0 dev
+> vite --host
+
+Port 5173 is in use, trying another one...
+
+  VITE v4.5.14  ready in 4433 ms
+
+  ➜  Local:   http://localhost:5174/
+  ➜  Network: http://192.168.88.129:5174/
+  ➜  Network: http://172.18.0.1:5174/
